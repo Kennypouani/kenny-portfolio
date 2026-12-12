@@ -1072,3 +1072,94 @@
     transform: none;
   }
 }
+
+
+/* =========================================
+   CORRECTION MOBILE — MODALE AGRIGEST
+========================================= */
+
+/* Fenêtre principale */
+.agrigest-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 12px;
+  overflow: hidden;
+}
+
+/* Contenu de la fenêtre */
+.agrigest-modal-panel {
+  position: relative;
+
+  width: 100%;
+  max-width: 1000px;
+
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  padding: 24px;
+}
+
+/* Bouton de fermeture */
+.agrigest-modal-close {
+  position: sticky;
+  top: 8px;
+  float: right;
+  z-index: 20;
+
+  display: grid;
+  place-items: center;
+
+  width: 44px;
+  height: 44px;
+
+  margin: 0 0 12px 12px;
+
+  flex-shrink: 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 50%;
+
+  color: #14243b;
+  background: #ffffff;
+
+  font-size: 26px;
+  line-height: 1;
+
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.agrigest-modal-close:hover {
+  color: #ffffff;
+  background: #12967a;
+}
+
+/* Adaptation aux petits écrans */
+@media (max-width: 600px) {
+  .agrigest-modal {
+    padding: 8px;
+  }
+
+  .agrigest-modal-panel {
+    max-height: calc(100vh - 16px);
+    max-height: calc(100dvh - 16px);
+
+    padding: 20px 16px;
+    border-radius: 14px;
+  }
+
+  .agrigest-modal-close {
+    top: 6px;
+    width: 42px;
+    height: 42px;
+    margin: 0 0 12px 10px;
+  }
+}
