@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://kenny-portfolio-ten.vercel.app/sitemap.xml
