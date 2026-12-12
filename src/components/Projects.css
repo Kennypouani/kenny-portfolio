@@ -1,0 +1,1074 @@
+
+/* =========================================
+   SECTION PROJETS — STYLE INITIAL
+========================================= */
+
+.projects-section {
+  padding: 110px 6%;
+  background: #f5f7fb;
+  color: #101d38;
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.projects-heading {
+  max-width: 720px;
+  margin-bottom: 55px;
+}
+
+.section-label {
+  color: #2879f5;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.projects-heading h2 {
+  font-size: clamp(35px, 5vw, 58px);
+  line-height: 1.12;
+  margin: 22px 0;
+  letter-spacing: -2px;
+}
+
+.projects-heading h2 span {
+  color: #2879f5;
+  display: block;
+}
+
+.projects-heading p,
+.project-description {
+  color: #64748b;
+  line-height: 1.8;
+}
+
+/* CARTE GESTION DE STOCK */
+
+.project-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 15px 45px rgba(15, 35, 70, 0.06);
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-category {
+  color: #2879f5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.project-top h3 {
+  font-size: clamp(23px, 3vw, 32px);
+  margin: 12px 0;
+}
+
+.project-status {
+  background: #e8f8ef;
+  color: #16834c;
+  padding: 9px 14px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.project-description {
+  max-width: 800px;
+  margin: 18px 0;
+}
+
+.project-tech {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 25px 0 35px;
+}
+
+.project-tech span {
+  padding: 8px 13px;
+  background: #edf3ff;
+  color: #235bc0;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* GALERIE INITIALE GESTION DE STOCK */
+
+.project-gallery {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 18px;
+}
+
+.project-main-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #101d38;
+  min-height: 260px;
+}
+
+.project-main-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+.image-overlay {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 25px 15px 15px;
+  color: white;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  font-size: 14px;
+}
+
+.project-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.project-thumbnail {
+  border: 1px solid #e2e8f0;
+  background: white;
+  padding: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  text-align: left;
+  color: #101d38;
+}
+
+.project-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 105px;
+  object-fit: cover;
+}
+
+.project-thumbnail span {
+  display: block;
+  padding: 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.project-thumbnail:hover {
+  border-color: #2879f5;
+}
+
+.project-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 35px;
+  padding-top: 25px;
+}
+
+.project-footer p {
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.project-github {
+  background: #101d38;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.project-github:hover {
+  background: #2879f5;
+}
+
+/* AGRANDISSEMENT DES IMAGES */
+
+.project-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10001;
+  background: rgba(4, 12, 29, 0.94);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.modal-content {
+  max-width: 1050px;
+  width: 100%;
+  text-align: center;
+  color: white;
+}
+
+.modal-content img {
+  width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.modal-content h3 {
+  margin-top: 15px;
+}
+
+.modal-content p {
+  color: #bdc8dc;
+  margin-top: 8px;
+}
+
+.modal-close {
+  position: absolute;
+  right: 30px;
+  top: 20px;
+  color: white;
+  background: transparent;
+  border: none;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+/* =========================================
+   AGRIGEST — CARTE PROJET
+========================================= */
+
+.agrigest-card {
+  margin-top: 35px;
+  padding: 38px;
+  overflow: hidden;
+  border-radius: 20px;
+  color: #f7fafc;
+  background: #071a35;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 18px 50px rgba(7, 26, 53, 0.14);
+}
+
+.agrigest-card-top,
+.agrigest-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.agrigest-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.agrigest-brand-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+  color: white;
+  background: #12967a;
+  font-size: 14px;
+}
+
+.agrigest-brand small {
+  display: block;
+  margin-top: 3px;
+  color: #9aadc4;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.agrigest-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #b9c9dc;
+  font-size: 12px;
+}
+
+.agrigest-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #5dcaa5;
+}
+
+.agrigest-card-body {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 45px;
+  padding: 55px 0 42px;
+}
+
+.agrigest-card-copy {
+  max-width: 470px;
+}
+
+.agrigest-eyebrow {
+  color: #5dcaa5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.agrigest-card-copy h3 {
+  margin: 18px 0;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+
+.agrigest-card-copy h3 span {
+  display: block;
+  color: #5dcaa5;
+}
+
+.agrigest-card-copy p {
+  color: #b5c4d6;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.agrigest-tags,
+.agrigest-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 24px 0;
+}
+
+.agrigest-tags span,
+.agrigest-tech-list span {
+  padding: 8px 12px;
+  border: 1px solid rgba(93, 202, 165, 0.22);
+  border-radius: 6px;
+  color: #c4f2df;
+  background: rgba(93, 202, 165, 0.08);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.agrigest-discover {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 14px 19px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 7px;
+  color: #071a35;
+  background: #5dcaa5;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s ease;
+  text-decoration: none;
+}
+
+.agrigest-discover:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.agrigest-discover span {
+  font-size: 18px;
+}
+
+.agrigest-preview {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 13px;
+  background: #102b4d;
+  cursor: pointer;
+}
+
+.agrigest-preview img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.35;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.agrigest-preview:hover img {
+  transform: scale(1.04);
+}
+
+.agrigest-preview-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 30px 15px 13px;
+  color: white;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  text-align: left;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.agrigest-card-bottom {
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: #9aadc4;
+  font-size: 11px;
+}
+
+/* =========================================
+   AGRIGEST — FENÊTRE DE PRÉSENTATION
+========================================= */
+
+.agrigest-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 25px;
+  overflow-y: auto;
+  background: rgba(3, 12, 27, 0.88);
+  backdrop-filter: blur(8px);
+}
+
+.agrigest-modal-panel {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 45px;
+  border-radius: 18px;
+  color: #14243b;
+  background: #ffffff;
+  box-shadow: 0 25px 90px rgba(0, 0, 0, 0.3);
+  animation: agrigestModalIn 0.3s ease;
+}
+
+@keyframes agrigestModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.agrigest-modal-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  margin: -20px -20px 0 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 50%;
+  color: #14243b;
+  background: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.agrigest-modal-header {
+  max-width: 700px;
+  padding: 10px 0 30px;
+}
+
+.agrigest-modal-header h2 {
+  margin: 15px 0;
+  color: #071a35;
+  font-size: clamp(32px, 5vw, 48px);
+  letter-spacing: -1.5px;
+}
+
+.agrigest-modal-header p,
+.agrigest-modal-section > p {
+  color: #64748b;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.agrigest-modal-hero {
+  overflow: hidden;
+  border-radius: 12px;
+  background: #071a35;
+}
+
+.agrigest-modal-hero img {
+  display: block;
+  width: 100%;
+  max-height: 480px;
+  object-fit: cover;
+}
+
+.agrigest-modal-section {
+  padding: 38px 0;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.agrigest-modal-section h3 {
+  margin: 13px 0;
+  color: #071a35;
+  font-size: 25px;
+  letter-spacing: -0.6px;
+}
+
+.agrigest-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.agrigest-feature {
+  padding: 22px;
+  border: 1px solid #e5ebf1;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.agrigest-feature > span {
+  color: #12967a;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.agrigest-feature h4 {
+  margin: 12px 0 8px;
+  color: #102b4d;
+  font-size: 15px;
+}
+
+.agrigest-feature p {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.agrigest-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.agrigest-gallery-item {
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: white;
+  color: #14243b;
+  text-align: left;
+  cursor: pointer;
+}
+
+.agrigest-gallery-item img {
+  display: block;
+  width: 100%;
+  height: 125px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.agrigest-gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.agrigest-gallery-item span {
+  display: block;
+  padding: 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.agrigest-tech-list {
+  margin-bottom: 0;
+}
+
+.agrigest-tech-list span {
+  color: #176b58;
+  background: #eaf7f1;
+  border-color: #d3eee2;
+}
+
+.agrigest-modal-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-top: 28px;
+}
+
+.agrigest-modal-footer strong {
+  color: #102b4d;
+  font-size: 14px;
+}
+
+.agrigest-modal-footer p {
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.agrigest-github {
+  display: inline-block;
+  padding: 13px 20px;
+  border-radius: 7px;
+  color: white;
+  background: #071a35;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.agrigest-github:hover {
+  background: #12967a;
+}
+
+/* =========================================
+   RESPONSIVE — TABLETTES ET MOBILES
+========================================= */
+
+@media (max-width: 768px) {
+  .projects-section {
+    padding: 75px 5%;
+  }
+
+  .project-card {
+    padding: 18px;
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .project-thumbnail img {
+    height: 100px;
+  }
+
+  .project-main-image img {
+    min-height: 200px;
+  }
+
+  .agrigest-card {
+    padding: 22px;
+  }
+
+  .agrigest-card-body {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 38px 0 30px;
+  }
+
+  .agrigest-modal {
+    padding: 10px;
+  }
+
+  .agrigest-modal-panel {
+    padding: 25px 18px;
+  }
+
+  .agrigest-modal-close {
+    margin: -10px -5px 0 10px;
+  }
+
+  .agrigest-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .agrigest-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .agrigest-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .agrigest-gallery-item img {
+    height: 180px;
+  }
+
+  .agrigest-card-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 420px) {
+  .project-thumbnails {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================================
+   AGRIGEST — AMÉLIORATION DE LA MODALE
+========================================= */
+
+.agrigest-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 25px;
+  overflow: hidden;
+
+  background: rgba(3, 12, 27, 0.88);
+  backdrop-filter: blur(9px);
+}
+
+.agrigest-modal-panel {
+  position: relative;
+
+  width: 100%;
+  max-width: 1000px;
+  max-height: calc(100vh - 50px);
+
+  margin: 0;
+  padding: 45px;
+
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #12967a #edf2f7;
+
+  border-radius: 18px;
+  color: #14243b;
+  background: #ffffff;
+
+  box-shadow: 0 25px 90px rgba(0, 0, 0, 0.3);
+
+  animation: agrigestModalIn 0.3s ease;
+}
+
+.agrigest-modal-panel::-webkit-scrollbar {
+  width: 7px;
+}
+
+.agrigest-modal-panel::-webkit-scrollbar-thumb {
+  background: #12967a;
+  border-radius: 20px;
+}
+
+.agrigest-modal-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  z-index: 5;
+
+  display: grid;
+  place-items: center;
+
+  width: 42px;
+  height: 42px;
+
+  margin: -20px -20px 0 15px;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 50%;
+
+  color: #14243b;
+  background: #ffffff;
+
+  font-size: 25px;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.agrigest-modal-close:hover {
+  color: #ffffff;
+  background: #12967a;
+  transform: rotate(90deg);
+}
+
+.agrigest-modal-hero img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+}
+
+.agrigest-gallery-item {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.agrigest-gallery-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(7, 26, 53, 0.12);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .agrigest-modal {
+    padding: 12px;
+  }
+
+  .agrigest-modal-panel {
+    max-height: calc(100vh - 24px);
+    padding: 28px 20px;
+    border-radius: 14px;
+  }
+
+  .agrigest-modal-close {
+    margin: -10px -5px 0 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .agrigest-modal-panel {
+    padding: 24px 16px;
+  }
+
+  .agrigest-modal-header h2 {
+    font-size: 30px;
+  }
+
+  .agrigest-modal-section {
+    padding: 28px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .agrigest-modal-panel {
+    animation: none;
+  }
+
+  .agrigest-gallery-item,
+  .agrigest-modal-close {
+    transition: none;
+  }
+}
+
+
+/* BANDEAU DE PRESENTATION AGRIGEST */
+
+.agrigest-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+  margin-top: 55px;
+  padding: 35px 40px;
+  border-radius: 14px;
+  color: white;
+  background: linear-gradient(120deg, #102b4d, #071a35);
+  border: 1px solid rgba(52, 120, 246, 0.2);
+}
+
+.agrigest-cta-content {
+  max-width: 650px;
+}
+
+.agrigest-cta-label {
+  color: #5dcaa5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.agrigest-cta-content h2 {
+  margin: 15px 0;
+  font-size: clamp(23px, 3vw, 32px);
+  line-height: 1.3;
+  letter-spacing: -1px;
+}
+
+.agrigest-cta-content p {
+  color: #b5c4d6;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.agrigest-cta-button {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #5dcaa5;
+  color: #071a35;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.agrigest-cta-button:hover {
+  background: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(93, 202, 165, 0.2);
+}
+
+.agrigest-cta-button span {
+  font-size: 18px;
+}
+
+/* INTERACTIONS DES PROJETS */
+
+.project-card {
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+  border-color: #cbdaf2;
+  box-shadow: 0 20px 55px rgba(15, 35, 70, 0.1);
+}
+
+.project-thumbnail {
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.project-thumbnail:hover {
+  border-color: #2879f5;
+  transform: translateY(-3px);
+}
+
+.project-main-image img {
+  transition: transform 0.4s ease;
+}
+
+.project-main-image:hover img {
+  transform: scale(1.035);
+}
+
+.project-github {
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.project-github:hover {
+  transform: translateY(-3px);
+}
+
+/* RESPONSIVE DU BANDEAU */
+
+@media (max-width: 768px) {
+  .agrigest-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 28px 24px;
+    margin-top: 35px;
+  }
+
+  .agrigest-cta-button {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .project-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .project-github {
+    display: inline-block;
+  }
+}
+
+@media (max-width: 480px) {
+  .agrigest-cta {
+    padding: 23px 18px;
+  }
+
+  .agrigest-cta-content h2 {
+    font-size: 24px;
+  }
+
+  .project-card {
+    padding: 18px 14px;
+    border-radius: 12px;
+  }
+
+  .project-top h3 {
+    font-size: 23px;
+  }
+
+  .project-tech {
+    gap: 8px;
+  }
+
+  .project-modal {
+    padding: 12px;
+  }
+
+  .modal-close {
+    top: 10px;
+    right: 15px;
+    font-size: 35px;
+  }
+
+  .modal-content img {
+    max-height: 65vh;
+  }
+}
+
+/* ACCESSIBILITE */
+
+.project-thumbnail:focus-visible,
+.project-github:focus-visible,
+.agrigest-cta-button:focus-visible,
+.agrigest-preview:focus-visible {
+  outline: 2px solid #3478f6;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card,
+  .project-thumbnail,
+  .project-main-image img,
+  .project-github,
+  .agrigest-cta-button {
+    transition: none;
+  }
+
+  .project-thumbnail:hover,
+  .project-github:hover,
+  .agrigest-cta-button:hover {
+    transform: none;
+  }
+}
